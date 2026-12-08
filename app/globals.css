@@ -1469,7 +1469,7 @@ h1 span:nth-child(3) {
     background: linear-gradient(0deg, rgba(8, 22, 17, 0.88) 0%, rgba(8, 22, 17, 0.56) 50%, rgba(8, 22, 17, 0.34) 100%);
   }
 
-  /* cover-mobile.webp is already cropped without the sky; 42% keeps the same framing
+  /* aerial-mobile.webp is already cropped without the sky; 42% keeps the same framing
      the phones had with the full photo. */
   .hero-media img {
     object-position: 42% 100%;

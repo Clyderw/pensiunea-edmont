@@ -560,7 +560,7 @@ export const content = {
 export type Copy = (typeof content)["ro"];
 
 export const galleryImages = [
-  "/images/cover.webp",
+  "/images/aerial.webp",
   "/images/room-bedside.webp",
   "/images/yard-view.webp",
   "/images/kitchen.webp",
