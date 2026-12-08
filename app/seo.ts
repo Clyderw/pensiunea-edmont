@@ -168,7 +168,7 @@ function lodging(language: Language) {
     description: home[language].business,
     url: absolute("/"),
     image: [
-      absolute("/images/hero.webp"),
+      absolute("/images/cover.webp"),
       absolute("/images/room-lamps.webp"),
       absolute("/images/balcony-view.webp"),
       absolute("/images/room-triple.webp"),

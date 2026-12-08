@@ -151,11 +151,11 @@ export const content = {
       alt: [
         "Pensiunea EdMont între dealurile verzi din Pietroșița",
         "Cameră dublă cu perete verde și veioze la Pensiunea EdMont",
-        "Cameră dublă cu ușă spre balcon la Pensiunea EdMont",
+        "Priveliște spre munți din curtea pensiunii",
         "Bucătăria comună de la Pensiunea EdMont",
         "Sala de mese interioară de la Pensiunea EdMont",
         "Baie proprie cu prosoape EdMont",
-        "Priveliște spre munți din ușa balconului",
+        "Loc de foc cu șezlonguri în curte, cu pensiunea în spate",
         "Cameră dublă cu fereastră mare la Pensiunea EdMont",
       ],
     },
@@ -418,11 +418,11 @@ export const content = {
       alt: [
         "Pensiunea EdMont among the green hills of Pietroșița",
         "Double room with a green wall and bedside lamps at Pensiunea EdMont",
-        "Double room with a balcony door at Pensiunea EdMont",
+        "Mountain view from the guesthouse garden",
         "Shared kitchen at Pensiunea EdMont",
         "Indoor dining room at Pensiunea EdMont",
         "Private bathroom with EdMont towels",
-        "Mountain view from a balcony door",
+        "Fire pit with deck chairs in the yard, the guesthouse behind",
         "Double room with a large window at Pensiunea EdMont",
       ],
     },
@@ -560,12 +560,12 @@ export const content = {
 export type Copy = (typeof content)["ro"];
 
 export const galleryImages = [
-  "/images/hero.webp",
+  "/images/cover.webp",
   "/images/room-bedside.webp",
-  "/images/room-window.webp",
+  "/images/yard-view.webp",
   "/images/kitchen.webp",
   "/images/dining.webp",
   "/images/bathroom.webp",
-  "/images/balcony-view.webp",
+  "/images/fire-pit.webp",
   "/images/room-whole.webp",
 ];

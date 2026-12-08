@@ -52,11 +52,11 @@ export default function HomePage({ language }: { language: Language }) {
         <div className="hero-media">
           {/* Phones get a crop of the middle of the photo without the sky: same look, a third of the weight. */}
           <picture>
-            <source media="(max-width: 920px)" srcSet={assetPath("/images/hero-mobile.webp")} width="720" height="702" />
+            <source media="(max-width: 920px)" srcSet={assetPath("/images/cover-mobile.webp")} width="720" height="702" />
             <img
-              src={assetPath("/images/hero.webp")}
+              src={assetPath("/images/cover.webp")}
               alt={t.gallery.alt[0]}
-              width="1200"
+              width="1600"
               height="900"
               fetchPriority="high"
             />

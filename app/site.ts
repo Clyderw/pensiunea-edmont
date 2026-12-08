@@ -11,13 +11,15 @@ export const absolute = (path: string) => `${siteUrl}${path}`;
 
 // Smaller copies (name-640.webp, name-960.webp) let phones download a lighter photo.
 const photoWidths: Record<string, number[]> = {
-  hero: [640, 960, 1200],
+  cover: [640, 960, 1600],
   "room-lamps": [640, 960, 1280],
   "room-bedside": [640, 960, 1280],
   "room-window": [640, 960, 1280],
   "room-whole": [640, 960, 1280],
   bathroom: [640, 960, 1280],
   "balcony-view": [640, 960, 1280],
+  "fire-pit": [640, 960, 1280],
+  "yard-view": [640, 960, 1280],
   kitchen: [640, 960, 1280],
   dining: [640, 960, 1280],
   "dining-detail": [640, 960, 1280],
