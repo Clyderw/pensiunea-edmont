@@ -11,7 +11,7 @@ export const absolute = (path: string) => `${siteUrl}${path}`;
 
 // Smaller copies (name-640.webp, name-960.webp) let phones download a lighter photo.
 const photoWidths: Record<string, number[]> = {
-  aerial: [640, 960, 1200],
+  "aerial-clean": [640, 960, 1200],
   "room-lamps": [640, 960, 1280],
   "room-bedside": [640, 960, 1280],
   "room-window": [640, 960, 1280],

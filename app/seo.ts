@@ -4,7 +4,7 @@ import { absolute, basePath, homePath, siteUrl } from "./site";
 import base from "./structured-data.json";
 
 const googleMaps = "https://maps.google.com/?cid=6745088281732642513";
-const ogImage: Record<Language, string> = { ro: "/og-edmont-aerial-ro.jpg", en: "/og-edmont-aerial-en.jpg" };
+const ogImage: Record<Language, string> = { ro: "/og-edmont-clean-ro.jpg", en: "/og-edmont-clean-en.jpg" };
 const ogImageAlt: Record<Language, string> = {
   ro: "Pensiunea EdMont între dealurile verzi din Pietroșița, văzută de sus",
   en: "Pensiunea EdMont among the green hills of Pietroșița, seen from above",
@@ -168,7 +168,7 @@ function lodging(language: Language) {
     description: home[language].business,
     url: absolute("/"),
     image: [
-      absolute("/images/aerial.webp"),
+      absolute("/images/aerial-clean.webp"),
       absolute("/images/room-lamps.webp"),
       absolute("/images/balcony-view.webp"),
       absolute("/images/room-triple.webp"),

@@ -52,9 +52,9 @@ export default function HomePage({ language }: { language: Language }) {
         <div className="hero-media">
           {/* Phones get a crop of the middle of the photo without the sky: same look, a third of the weight. */}
           <picture>
-            <source media="(max-width: 920px)" srcSet={assetPath("/images/aerial-mobile.webp")} width="720" height="702" />
+            <source media="(max-width: 920px)" srcSet={assetPath("/images/aerial-clean-mobile.webp")} width="720" height="702" />
             <img
-              src={assetPath("/images/aerial.webp")}
+              src={assetPath("/images/aerial-clean.webp")}
               alt={t.gallery.alt[0]}
               width="1200"
               height="900"

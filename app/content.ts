@@ -150,13 +150,13 @@ export const content = {
       title: "Cum arată un sejur la EdMont",
       alt: [
         "Pensiunea EdMont între dealurile verzi din Pietroșița",
-        "Cameră dublă cu perete verde și veioze la Pensiunea EdMont",
         "Priveliște spre munți din curtea pensiunii",
+        "Cameră dublă cu perete verde și veioze la Pensiunea EdMont",
+        "Cameră dublă cu fereastră mare la Pensiunea EdMont",
+        "Baie proprie cu prosoape EdMont",
         "Bucătăria comună de la Pensiunea EdMont",
         "Sala de mese interioară de la Pensiunea EdMont",
-        "Baie proprie cu prosoape EdMont",
         "Loc de foc cu șezlonguri în curte, cu pensiunea în spate",
-        "Cameră dublă cu fereastră mare la Pensiunea EdMont",
       ],
     },
     faq: {
@@ -417,13 +417,13 @@ export const content = {
       title: "What a stay at EdMont looks like",
       alt: [
         "Pensiunea EdMont among the green hills of Pietroșița",
-        "Double room with a green wall and bedside lamps at Pensiunea EdMont",
         "Mountain view from the guesthouse garden",
+        "Double room with a green wall and bedside lamps at Pensiunea EdMont",
+        "Double room with a large window at Pensiunea EdMont",
+        "Private bathroom with EdMont towels",
         "Shared kitchen at Pensiunea EdMont",
         "Indoor dining room at Pensiunea EdMont",
-        "Private bathroom with EdMont towels",
         "Fire pit with deck chairs in the yard, the guesthouse behind",
-        "Double room with a large window at Pensiunea EdMont",
       ],
     },
     faq: {
@@ -560,12 +560,12 @@ export const content = {
 export type Copy = (typeof content)["ro"];
 
 export const galleryImages = [
-  "/images/aerial.webp",
-  "/images/room-bedside.webp",
+  "/images/aerial-clean.webp",
   "/images/yard-view.webp",
+  "/images/room-bedside.webp",
+  "/images/room-whole.webp",
+  "/images/bathroom.webp",
   "/images/kitchen.webp",
   "/images/dining.webp",
-  "/images/bathroom.webp",
   "/images/fire-pit.webp",
-  "/images/room-whole.webp",
 ];
